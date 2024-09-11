@@ -17,7 +17,8 @@ It can also:
 ### Setup
 
 1. The app checks if the module name is in the list `loaded_modules` in the config
-2. The `new` function is called and returns a module struct that contains the initial state of the module
+2. The `new` function is called and returns a struct that implements `SabiModule`
+    - this should be loaded with the initial state of the module
 
 ### Initialization
 1. `SabiModule::update_config` is called with the data from the config file
