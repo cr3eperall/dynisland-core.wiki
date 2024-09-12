@@ -1,4 +1,3 @@
-## `ActivityWidget`
 This custom GTK widget is the main object that the module sends to the app to be displayed.
 
 It handles:
