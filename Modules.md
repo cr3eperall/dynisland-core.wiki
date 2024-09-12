@@ -12,7 +12,7 @@ It can also:
 - Generate a formatted default config to help the end user
 - Receive commands from the cli
 
-A template for new modules can be found [here](https://github.com/cr3eperall/dynisland-module-template)
+A template for new modules can be found [here](https://github.com/cr3eperall/dynisland-module-template) and various examples can be found [here](https://github.com/cr3eperall/dynisland-modules)
 
 # Module lifetime
 
